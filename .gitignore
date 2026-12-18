@@ -12,3 +12,4 @@ dist/
 *.npz
 /backend/test_images/
 /ai_model/chest_xray/
+!/backend/model/pneumonia_model_v2.keras

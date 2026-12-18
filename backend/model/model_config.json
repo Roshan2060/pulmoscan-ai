@@ -1,0 +1,16 @@
+{
+    "model_version": "2.0",
+    "image_size": [
+        224,
+        224
+    ],
+    "channels": 1,
+    "preprocessing": "crop",
+    "normalization": 255.0,
+    "threshold": 0.6801884174346924,
+    "class_names": {
+        "0": "NORMAL",
+        "1": "PNEUMONIA"
+    },
+    "tensorflow_version": "2.21.0"
+}
